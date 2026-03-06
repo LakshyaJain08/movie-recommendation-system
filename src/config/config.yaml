@@ -1,0 +1,17 @@
+data:
+  raw_ratings_path: data/raw/ratings.txt
+  raw_movies_path: data/raw/movie_titles_1_.csv
+  processed_path: data/processed/
+  interim_path: data/interim/
+
+model:
+  svd:
+    n_factors: 100
+    lr_all: 0.005
+    reg_all: 0.02
+
+  ncf:
+    embedding_dim: 64
+    lr: 0.001
+    batch_size: 1024
+    epochs: 5
